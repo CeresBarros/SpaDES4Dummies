@@ -13,7 +13,7 @@ defineModule(sim, list(
   timeunit = "year",
   citation = list("citation.bib"),
   documentation = list("README.txt", "temperature.Rmd"),
-  reqdPkgs = list("SpaDES.core (>=2.0.2)",
+  reqdPkgs = list("quickPlot", "SpaDES.core (>=2.0.2)",
                   "terra", "ropensci/NLMR"),
    parameters = bindrows(
     #defineParameter("paramName", "paramClass", value, min, max, "parameter description"),

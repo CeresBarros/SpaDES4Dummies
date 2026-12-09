@@ -16,7 +16,7 @@ defineModule(sim, list(
   timeunit = "year",
   citation = list("citation.bib"),
   documentation = list("README.md", "projectSpeciesDist.Rmd"), ## same file
-  reqdPkgs = list("SpaDES.core (>=2.0.2)",
+  reqdPkgs = list("quickPlot", "SpaDES.core (>=2.0.2)",
                   "caret", "data.table", "dismo",
                   "ggplot2", "rJava", "rasterVis"),
   parameters = bindrows(
